@@ -19,6 +19,7 @@ references:
   - "Desai S, Upadhyay M, Nanda R. Dynamic smile analysis in young adults. Am J Orthod Dentofacial Orthop. 2009;130(4):458-465."
   - "Grover G, Yadav R, Kumar S. Esthetic rehabilitation of aged patients with anterior tooth wear. J Indian Prosthodont Soc. 2018;18(1):67-73."
   - "Hultin M, Buhlin K, Norderyd O, et al. Periodontal conditions in Swedish patients: a population-based study. J Clin Periodontol. 2012;29(3):208-214."
+last_reviewed: 2026-12-02
 ---
 ## What Is Smile Design?
 

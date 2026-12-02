@@ -27,6 +27,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/25438246
   - title: "Cost-effectiveness analysis of periodontal maintenance recall intervals: balance between prevention and intervention"
     url: https://www.ncbi.nlm.nih.gov/pubmed/24572293
+last_reviewed: 2026-12-02
 ---
 Once your dentist has treated gum disease or you're committed to keeping optimal oral health, one important question becomes: how often should you actually get expert cleanings? The standard answer of "every six months" works for many people, but it's not one-size-fits-all. Some patients truly need cleanings more frequently, while others with excellent oral health might thrive with less frequent visits. Your ideal cleaning schedule depends on your individual gum health, disease history, and lifestyle factors. Let's explore how to figure out what's right for your situation.
 

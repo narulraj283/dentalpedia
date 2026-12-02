@@ -21,6 +21,7 @@ references:
   - "Nusstein JM, Reader A, Beck M. Anesthetic efficacy of different volumes of lidocaine with epinephrine in inferior alveolar nerve blocks. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2002;94(3):381-386."
   - "Replogle K, Reader A, Nist R, et al. Anesthetic efficacy of the supplemental intraosseous injection of 2% mepivacaine (1:20,000 levonordefrin) to augment an inferior alveolar nerve block. Oral Surg Oral Med Oral Pathol. 1997;84(5):506-512."
   - "Rood JP, Pateromichelakis S. Infection following the extraction of teeth. Br Dent J. 1981;151(3):105-108."
+last_reviewed: 2026-12-02
 ---
 ## Understanding Dental Anesthesia: What Really Happens
 

@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/9120163
   - title: "Kuhl EA, Tickle-Degnen L, Levy CE, Maytal G. Impact of Parkinson's disease on patients' sexual function and relationships. Parkinsonism Relat Disord. 2007;13(8):461-470."
     url: https://pubmed.ncbi.nlm.nih.gov/17336141
+last_reviewed: 2026-12-02
 ---
 ## Why Swallowing Becomes Difficult After Dental Surgery or with Missing Teeth
 

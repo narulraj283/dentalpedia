@@ -48,6 +48,7 @@ slug: periodontal-maintenance-ongoing-therapy
 subcategory: Periodontic Overview
 subcategory_slug: overview-perio
 title: Periodontal Maintenance Ongoing Therapy
+last_reviewed: 2026-12-02
 ---
 ## What Is Supportive Periodontal Therapy?
 

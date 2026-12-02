@@ -19,6 +19,7 @@ references:
   - "Tanner AC, Kressirer CA, Rotgans GI. Interrelationships of human oral bacteria. Infect Immun. 1969;1(4):304-313."
   - "Visser JB, Borman JW. Demineralization and remineralization in the oral environment. J Dent. 1992;20(3):163-167."
   - "Duckworth R. The teeth and systemic disease. Dent Update. 2003;30(1):6-13."
+last_reviewed: 2026-12-02
 ---
 ## The Cavity Formation Process: The Basics
 

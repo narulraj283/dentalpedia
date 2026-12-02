@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/23029080
   - title: "Kokich VO, Kiyak HA, Shapiro PA. Comparing the perception of dentists and lay people to altered dental esthetics. J Esthet Dent. 1999;11(6):311-324."
     url: https://pubmed.ncbi.nlm.nih.gov/10816743
+last_reviewed: 2026-12-02
 ---
 ## Different Tooth Shapes, Different Looks
 

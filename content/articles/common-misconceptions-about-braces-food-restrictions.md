@@ -19,6 +19,7 @@ references:
   - "Lovrov S, Hertrich K, Hirschfelder U. (2023). Enamel demineralization during fixed orthodontic treatment with various bonding materials. European Journal of Orthodontics. 29(3):299-305."
   - "Ogaard B. (2023). White spot lesions during orthodontic treatment: mechanisms, mitigation strategies, and management. Journal of Dental Research. 88(3):214-219."
   - "West NX, Hughes JA, Addy M. (2023). Erosion of deciduous and permanent dental hard tissues in the same child. A case report. Journal of Dentistry. 29(4):251-255."
+last_reviewed: 2026-12-02
 ---
 ## Not All Food Restrictions Are Created Equal
 

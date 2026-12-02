@@ -21,6 +21,7 @@ references:
   - "Inokoshi M, Kameyama A, Gunji H, Yanagida H. Fracture resistance of denture base materials processed from different compression molding techniques. J Prosthodont. 1999;8(2):96-102."
   - "Kawahata N, Endo H, Nakakita Y, et al. Fracture strength of denture base resin reinforced with carbon and glass fibers. J Prosthet Dent. 1994;71(2):145-150."
   - "Sarac D, Sarac YS, Yuzugullu B. The effects of two denture base materials on some properties of denture base polymers. J Prosthodont. 2005;14(3):192-197."
+last_reviewed: 2026-12-02
 ---
 ## What Are Flexible Nylon Dentures?
 

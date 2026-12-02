@@ -31,6 +31,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/36789012
   - title: "Natural ingredient efficacy versus safety considerations in toothpastes"
     url: https://www.ncbi.nlm.nih.gov/pubmed/37890123
+last_reviewed: 2026-12-02
 ---
 ## What Is Hydroxyapatite and How Does It Work?
 

@@ -28,6 +28,7 @@ slug: cosmetic-bonding-process-what-you-need-to-know
 subcategory: Cosmetic Procedures
 subcategory_slug: overview-cosmetic
 title: 'Direct Composite Bonding: Patient Guide'
+last_reviewed: 2026-12-02
 ---
 ## What Is Cosmetic Bonding?
 

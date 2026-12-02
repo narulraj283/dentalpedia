@@ -31,6 +31,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/27575254
   - title: "Longevity of Composite Resin Versus Amalgam Restorations in Posterior Teeth"
     url: https://www.ncbi.nlm.nih.gov/pubmed/25634795
+last_reviewed: 2026-12-02
 ---
 ## Don't Panic—This Is Fixable
 

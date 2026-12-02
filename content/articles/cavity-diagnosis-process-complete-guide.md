@@ -19,6 +19,7 @@ references:
   - "Angmar-Månsson B, Ten Bosch JJ. Quantitative light-induced fluorescence (QLF): a method for assessment of incipient caries lesions. Dentomaxillofac Radiol. 2001;30(6):298-307."
   - "Pitts NB, Ekstrand KR. International Caries Detection and Assessment System (ICDAS) and its International Caries Classification and Management System (ICCMS) - methods for staging of the caries process and enabling individualized management procedures and outcomes assessment. Community Dent Oral Epidemiol. 2013;41(1):e41-52."
   - "Lussi A, Megert B, Longbottom C, Reich E, Francescut P. Clinical performance of a laser fluorescence system for detection of occlusal caries lesions. Helv Odontol Acta. 1999;43(1):25-33."
+last_reviewed: 2026-12-02
 ---
 ## Modern Cavity Detection Methods
 

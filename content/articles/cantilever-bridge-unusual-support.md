@@ -19,6 +19,7 @@ references:
   - "Mayland T, Kerchner RJ, Kerchner JN. Stress analysis in periodontal ligament and bone due to asymmetric occlusal loading. J Prosthet Dent. 1987;57(2):154-160."
   - "Reeves WG. Restorative Dental Materials. 13th ed. St. Louis: Mosby Elsevier; 2013."
   - "Wassell RW, Watson RM, Dent M. Crowns and other extra-coronal restorations: preparations, procedures and materials. Br Dent J. 2002;192(11):599-604."
+last_reviewed: 2026-12-02
 ---
 ## What Is a Cantilever Bridge?
 

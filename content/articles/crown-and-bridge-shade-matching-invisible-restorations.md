@@ -19,6 +19,7 @@ references:
   - "Chu SJ, Trushkowsky RD, Paravina RD. Cyberchron and spectrophotometry in color matching. Pract Proced Aesthet Dent. 2010;22(6):359-365."
   - "Ragain JC, Johnston WM. Color acceptance of direct dental restorative materials by human observers. Color Res Appl. 2000;25(4):278-288."
   - "Pecho OE, Gómez-Polo C, Machuca C, Martínez Vázquez de Parga JA. Visual and instrumental shade matching using VITA Easyshade and comparator. J Dent. 2016;44:82-88."
+last_reviewed: 2026-12-02
 ---
 Getting a crown or bridge that looks completely natural is a top priority for most people. You want the restoration to blend seamlessly with your surrounding teeth so nobody can tell it's not a real tooth. This is trickier than it sounds because tooth color is surprisingly complex. Let's explore how your dentist matches the shade of crowns and bridges to your natural teeth.
 

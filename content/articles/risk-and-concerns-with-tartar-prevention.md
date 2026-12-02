@@ -44,6 +44,7 @@ slug: risk-and-concerns-with-tartar-prevention
 subcategory: Preventive Overview
 subcategory_slug: overview-prevent
 title: Risk and Concerns with Tartar Prevention
+last_reviewed: 2026-12-02
 ---
 ## Understanding Tartar Prevention: What You Need to Know
 

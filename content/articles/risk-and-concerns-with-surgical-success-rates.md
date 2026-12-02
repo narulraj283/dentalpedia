@@ -47,6 +47,7 @@ slug: risk-and-concerns-with-surgical-success-rates
 subcategory: Surgical Overview
 subcategory_slug: overview-surgery
 title: Risk and Concerns with Surgical Success Rates
+last_reviewed: 2026-12-02
 ---
 ## What Does "Success Rate" Really Mean?
 

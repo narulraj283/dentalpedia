@@ -27,6 +27,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4816625/
   - title: "Systemic Manifestations of Untreated Periodontitis: A Clinical Review"
     url: https://onlinelibrary.wiley.com/doi/full/10.1111/jcpe.12842
+last_reviewed: 2026-12-02
 ---
 ## Recognizing Gum Disease: What Actually Matters
 

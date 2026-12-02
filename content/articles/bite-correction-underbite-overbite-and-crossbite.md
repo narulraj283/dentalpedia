@@ -19,6 +19,7 @@ references:
   - "Baccetti T, McGill JS, Franchi L, McNamara JA, Tollaro I. Skeletal effects of early treatment of anterior open bite with func-appliances. American Journal of Orthodontics and Dentofacial Orthopedics. 1998;113(3):268-275."
   - "Kim YH. Overbite depth indicator with particular reference to anterior open bite and deep bite. American Journal of Orthodontics. 1974;65(6):586-611."
   - "Lasry V, Demange C, Cossuta G. Prevalence of dental and oral anomalies and occupational hazards in the dental office. Occupational Medicine. 1995;45(4):221-225."
+last_reviewed: 2026-12-02
 ---
 ## Understanding Overbite vs. Open Bite
 

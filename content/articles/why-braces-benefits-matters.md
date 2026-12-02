@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/26890556
   - title: "Psychological outcomes and self-esteem following comprehensive orthodontic treatment"
     url: https://pubmed.ncbi.nlm.nih.gov/27550098
+last_reviewed: 2026-12-02
 ---
 ## Why This Matters for Your Health
 

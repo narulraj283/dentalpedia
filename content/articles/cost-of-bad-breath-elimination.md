@@ -21,6 +21,7 @@ references:
   - "Attia EL, Curro FA, Gold MA, et al. Development and validation of the Halitosis Impact Scale. J Am Dent Assoc. 2009;140(4):461-469."
   - "Delanghe B, Groote AJ, Winkel EG, et al. Clinical diagnosis of halitosis: a scoping review. J Breath Res. 2015;9(4):044001."
   - "Seemann R, Kison A, Bizhang M, et al. An intraoral sampling technique for the detection of periodontal microorganisms producing halitosis. Arch Oral Biol. 2005;50(2):106-111."
+last_reviewed: 2026-12-02
 ---
 Bad breath embarrasses people and impacts relationships and confidence. The good news: most causes are simple to fix, and solutions are affordable. This guide explains what causes bad breath and how to fix it.
 

@@ -21,6 +21,7 @@ references:
   - "Ades AG, et al. Gingival outcomes with clear aligners versus fixed appliances. Am J Orthod Dentofacial Orthop. 2019;156(3):323-331."
   - "Mizrahi E. Enamel opacity following orthodontic treatment. Am J Orthod. 1983;84(4):323-331."
   - "Gorelick L, et al. White spot formation after bonding and banding. Am J Orthod. 1982;81(1):25-30."
+last_reviewed: 2026-12-02
 ---
 Taking care of braces requires different techniques than normal tooth cleaning. Your brackets and wires create plaque traps that standard brushing can't reach. The good news? With the right approach, you can keep your teeth cavity-free and healthy during the entire treatment period. This guide covers the essential care strategies.
 

@@ -20,6 +20,7 @@ references:
   - "Preshaw PM, et al. Changes in subgingival flora and bleeding on probing following conventional plaque removal with or without antibiotic therapy. J Clin Periodontol. 2002;29(9):855-863."
   - "Johnson P, et al. Bleeding on probing and gingival recession in patients with treated periodontitis. J Clin Periodontol. 2014;41(9):854-862."
   - "Ramfjord SP. The Periodontal Status Index. J Periodontol. 1974;45(8):602-610."
+last_reviewed: 2026-12-02
 ---
 ## Why This Simple Test Matters
 

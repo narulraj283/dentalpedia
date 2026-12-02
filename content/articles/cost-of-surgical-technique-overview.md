@@ -21,6 +21,7 @@ references:
   - "Roberts WE, Goodacre CJ, Heijl L, et al. Surgical protocol for implant placement and osseointegration achievement. Oral and Maxillofacial Surgery Clinics. 2021;32(2):213-231."
   - "Buser D, Sennerby L, De Bruyn H. Modern implant dentistry based on osseointegration. Periodontology 2000. 2021;76(1):9-24."
   - "Jensen OT, Kughirt RE. The Sinus Bone Graft (2nd ed.). Hanover Park: Quintessence Publishing; 2019."
+last_reviewed: 2026-12-02
 ---
 ## Understanding Different Surgical Approaches
 

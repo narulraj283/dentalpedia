@@ -21,6 +21,7 @@ references:
   - "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery (7th ed.). St. Louis: Elsevier Mosby; 2019."
   - "Newman MG, Takei HF, Klokkevold PR. Clinical Periodontology (12th ed.). Philadelphia: Elsevier Saunders; 2021."
   - "Schropp L, Wenzel A, Kostopoulos L, et al. Bone healing and soft tissue contour changes following single-tooth extraction. Journal of Clinical Periodontology. 2019;30(3):274-280."
+last_reviewed: 2026-12-02
 ---
 ## Understanding Extraction Costs
 

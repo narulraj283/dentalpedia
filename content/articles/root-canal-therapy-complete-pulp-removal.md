@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/25125827
   - title: "Siqueira JF Jr. Microbial causes of endodontic flare-ups. Int Endod J. 2003;36(7):453-463."
     url: https://pubmed.ncbi.nlm.nih.gov/12823702
+last_reviewed: 2026-12-02
 ---
 ## Understanding Why You Need a Root Canal
 

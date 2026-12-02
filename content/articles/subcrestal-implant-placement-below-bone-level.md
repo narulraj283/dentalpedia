@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/18771358
   - title: "Brodie AM, Thompson GA. Coronal microsurgery for preservation of natural dentition. Dent Clin North Am. 2016;60(3):429-443."
     url: https://pubmed.ncbi.nlm.nih.gov/27336626
+last_reviewed: 2026-12-02
 ---
 ## Introduction
 

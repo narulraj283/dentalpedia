@@ -19,6 +19,7 @@ references:
   - "Walsh T, et al. Dietary sugars and dental caries: a systematic review. Evidence-Based Dentistry. 2021;22(1):10-18."
   - "Yildirim S, et al. Milk and cheese consumption patterns and caries prevalence in 12-year-olds. Community Dentistry and Oral Epidemiology. 2022;50(6):443-451."
   - "Reynolds EC. Advanced techniques for remineralization with casein phosphopeptide-stabilized calcium phosphate nanocomplexes. Monographs in Oral Science. 2023;30:89-103."
+last_reviewed: 2026-12-02
 ---
 When thinking about cavity prevention, you probably focus on brushing, flossing, and avoiding sugar. But here's something many people don't realize: what you eat can actually strengthen your teeth and protect them against decay. Dairy products, especially cheese and milk, are cavity-fighting superfoods that work in multiple ways to keep your teeth healthy.
 

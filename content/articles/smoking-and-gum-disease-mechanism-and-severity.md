@@ -27,6 +27,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/12044043
   - title: "Ryder MI. The influence of smoking on host response in periodontal infections. Periodontology 2000. 2007;43(1):267-277."
     url: https://pubmed.ncbi.nlm.nih.gov/17214842
+last_reviewed: 2026-12-02
 ---
 ## How Smoking Damages Your Gums
 

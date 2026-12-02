@@ -19,6 +19,7 @@ references:
   - "Fine DH, et al. Effect of a chlorhexidine gluconate rinse on new bacterial attachment to teeth in vivo. Journal of Clinical Periodontology. 1996;23(5):495-498."
   - "Renton-Harper P, et al. The antimicrobial effects of a zinc citrate and triclosan containing mouthrinse. Journal of Periodontology. 1996;67(6):618-623."
   - "Walsh LJ. Safety and efficacy of mouthrinses. Australian Dental Journal. 2003;48(3):148-160."
+last_reviewed: 2026-12-02
 ---
 Walking down the mouthwash aisle, you'll see hundreds of products with marketing claims about "fresh breath," "advanced plaque control," and "natural ingredients." How do you choose? Learning more about [Oral Health Habits Complete Guide](/article/oral-health-habits-complete-guide.html) can help you understand this better. Understanding what active ingredients actually do helps.
 

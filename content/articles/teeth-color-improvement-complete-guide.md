@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/28877276
   - title: "Da Silva MM, et al. Clinical and esthetic evaluation of composite bonded veneers. J Esthet Dent. 2015;27(6):360-367."
     url: https://pubmed.ncbi.nlm.nih.gov/26637125
+last_reviewed: 2026-12-02
 ---
 ## Two Types of Tooth Stains
 

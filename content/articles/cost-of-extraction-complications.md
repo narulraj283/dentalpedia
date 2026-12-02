@@ -21,6 +21,7 @@ references:
   - "Blondeau F, Daniel NG. Extraction of impacted mandibular third molars: anatomical and surgical considerations. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2007;103(3):e1-e23."
   - "Renton T, Smeeton N, McGurk M. Nerve and bone injury in third molar surgery: incidence, severity, and shortterm sequelae. Br J Oral Maxillofac Surg. 2012;50(4):293-299."
   - "Alexander RE. Dental extraction wound healing: a clinical perspective. J Can Dent Assoc. 2000;66(4):200-206."
+last_reviewed: 2026-12-02
 ---
 Most tooth extractions go smoothly, but problems can occur. Understanding what problems cost and how to prevent them helps you make informed decisions about extraction versus saving teeth. It's also important to know that specialist expertise much reduces problems.
 

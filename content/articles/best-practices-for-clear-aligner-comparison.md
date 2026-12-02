@@ -19,6 +19,7 @@ references:
   - "Castroflorio T, Fastuca R, Zicari F, et al. Predictability of transverse changes with Invisalign® treatment. Eur J Orthod. 2019;41(1):31-40."
   - "Hawes MJ, Haase E. Directionality of forces from removable retainers: a laboratory investigation. Am J Orthod Dentofacial Orthop. 1992;102(6):519-528."
   - "Brezniak N, Wasserstein A. Root resorption after orthodontic treatment: part 2. Literature review. Am J Orthod Dentofacial Orthop. 1993;103(2):138-146."
+last_reviewed: 2026-12-02
 ---
 Clear aligners have completely changed orthodontics. Instead of visible brackets and wires, you wear a series of clear plastic trays that gradually shift your teeth into place. They look invisible (which is huge if you care about appearance), and you can take them out to eat. But not all clear aligner systems are the same, and they're not right for everyone.
 

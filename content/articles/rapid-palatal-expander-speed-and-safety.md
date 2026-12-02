@@ -29,6 +29,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/267346
   - title: "Bate R, Isaacson KG. Rapid maxillary expansion revisited. Dent Update. 1998;25(9):384-390."
     url: https://pubmed.ncbi.nlm.nih.gov/10619872
+last_reviewed: 2026-12-02
 ---
 ## How a Palatal Expander Widens Your Upper Jaw
 

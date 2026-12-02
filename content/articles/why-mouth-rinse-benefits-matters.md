@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/26935472
   - title: "Stain and Discoloration Associated with Antimicrobial Mouthwash Agents"
     url: https://pubmed.ncbi.nlm.nih.gov/27634537
+last_reviewed: 2026-12-02
 ---
 Most mouthwashes are just minty water that makes your breath fresh—they prevent nothing. But some rinses actually prevent cavities or gum disease, while others are pure marketing. Understanding which products work for which problems helps you avoid wasting money on rinses that do nothing.
 

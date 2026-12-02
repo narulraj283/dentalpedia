@@ -44,6 +44,7 @@ slug: severe-toothache-causes-and-emergency-treatment
 subcategory: Emergency Overview
 subcategory_slug: overview-emergency
 title: Severe Toothache Causes and Emergency Treatment
+last_reviewed: 2026-12-02
 ---
 ## Introduction
 

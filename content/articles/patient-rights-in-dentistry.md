@@ -41,6 +41,7 @@ slug: patient-rights-in-dentistry
 subcategory: Practice & Insurance Overview
 subcategory_slug: overview-practice
 title: Patient Rights in Dentistry
+last_reviewed: 2026-12-02
 ---
 ## Your Basic Rights as a Dental Patient
 

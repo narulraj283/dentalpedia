@@ -18,6 +18,7 @@ slug: second-opinion-when-to-seek-another-dentist
 subcategory: General Overview
 subcategory_slug: overview-general
 title: Second Opinion When to Seek Another Dentist
+last_reviewed: 2026-12-02
 ---
 ## Your Right to a Second Opinion
 

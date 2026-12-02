@@ -19,6 +19,7 @@ references:
   - "Linge BO, Linge L. Apical root resorption in upper anterior teeth. Eur J Orthod. 1983;5(3):173-183."
   - "Ngan P, Hornsby K, Weissmann S. Dentofacial development and adaptation to extraoral forces. Semin Orthod. 1997;3(3):189-200."
   - "Consolaro A. Movimentação dentária induzida: mecanismos, especialidades envolvidas e protocolos clínicos. 2nd ed. Maringá: Dental Press; 2018."
+last_reviewed: 2026-12-02
 ---
 ## How Your Teeth Actually Move: Understanding Orthodontic Forces
 

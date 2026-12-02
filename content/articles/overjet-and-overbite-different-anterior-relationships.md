@@ -44,6 +44,7 @@ slug: overjet-and-overbite-different-anterior-relationships
 subcategory: Orthodontic Overview
 subcategory_slug: overview-ortho
 title: Overjet and Overbite Different Anterior Relationships
+last_reviewed: 2026-12-02
 ---
 ## What's the Difference Between Overjet and Overbite?
 

@@ -29,6 +29,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/26871640
   - title: "Alikhani M, Alansari S, Sangsuwon C, Nervina JM, Grape E, Shahidi P, Aminoshariae A, Alborzi S, Somerman MJ. CDK4/6 Inhibition Accelerates Orthodontic Tooth Movement in Vitro and in Vivo. Journal of Dental Research. 2018;97(4):423-429."
     url: https://pubmed.ncbi.nlm.nih.gov/29261030
+last_reviewed: 2026-12-02
 ---
 ## Introduction
 

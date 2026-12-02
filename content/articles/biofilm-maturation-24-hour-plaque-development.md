@@ -21,6 +21,7 @@ references:
   - "Eick S, Straube E, Guentsch A, et al. Comparison of real-time PCR and DGGE analysis of subgingival microbiota during the development of experimental gingivitis. J Clin Periodontol. 2006;33(10):711-717."
   - "Palmer RJ Jr, Gordon SM, Cisar JO, et al. Coaggregation-mediated interactions of streptococci and actinomyces detected in initial human dental plaque. J Bacteriol. 2003;185(11):3400-3409."
   - "Tseng CC, Sabet M, Srikantha T, et al. Saliva-mediated transcriptional regulation of a biofilm adhesin operon. Mol Microbiol. 2007;65(2):324-330."
+last_reviewed: 2026-12-02
 ---
 ## How Plaque Forms: The First Few Hours
 

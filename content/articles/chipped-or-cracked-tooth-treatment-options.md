@@ -27,6 +27,7 @@ slug: chipped-or-cracked-tooth-treatment-options
 subcategory: Fillings & Restorations
 subcategory_slug: fillings-restorations
 title: 'Chipped or Cracked Tooth: Treatment Options and What'
+last_reviewed: 2026-12-02
 ---
 A chipped or cracked tooth can range from a minor cosmetic problem to a serious issue requiring root canal treatment. How bad your tooth damage is determines what treatment you'll need. The good news: modern dentistry offers many options to repair or restore damaged teeth, and early treatment typically means simpler, less expensive solutions.
 

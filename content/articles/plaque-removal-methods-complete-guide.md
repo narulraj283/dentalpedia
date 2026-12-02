@@ -29,6 +29,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/8910810
   - title: "Ciancio SG, Ashley P. Form and Function of Periodontal Tissues. Periodontal Literature Reviews. 1999;10(3):45-58."
     url: https://pubmed.ncbi.nlm.nih.gov/
+last_reviewed: 2026-12-02
 ---
 ## What Is Plaque and Why It Matters
 

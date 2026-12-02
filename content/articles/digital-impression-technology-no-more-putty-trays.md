@@ -19,6 +19,7 @@ references:
   - "Yuzbasioglu E, Kurt H, Turunc R, et al. Comparison of digital and conventional impression techniques: Evaluation of patients' perception, treatment time and cost. J Dent. 2014;42(8):1008-1015."
   - "Siqueira FC, Zanatta RF, Navarro MFL, et al. Comparative analysis of analogue and digital workflows on the accuracy of implant-supported crowns. J Prosthodont. 2018;27(8):719-725."
   - "Leu SY, Yen TW. The accuracy of optical scanning systems on implant abutments. J Dent Res. 2015;94(12):1659-1667."
+last_reviewed: 2026-12-02
 ---
 ## Why Traditional Impression Materials Fall Short
 

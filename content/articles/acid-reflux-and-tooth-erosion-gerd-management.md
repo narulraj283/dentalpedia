@@ -19,6 +19,7 @@ references:
   - "Ganss C, Klimek J, Giese K. Dental erosion in children and adolescents—a cross-sectional study and investigation of physiological factors. Pediatric Dentistry. 2001;23(1):7-12."
   - "Smith BG, Knight JK. An index for measuring the wear of teeth. British Dental Journal. 1984;156(12):435-438."
   - "Zero DT. Erosion—etiology, epidemiology, and clinical challenges. Journal of the American Dental Association. 2016;137(10):15S-19S."
+last_reviewed: 2026-12-02
 ---
 ## Acid Reflux and Your Teeth
 

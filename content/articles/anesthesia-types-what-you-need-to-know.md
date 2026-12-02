@@ -19,6 +19,7 @@ references:
   - "VC Runge et al. The relationship between pain management and patient satisfaction. J Dent Res. 2018;97(3):299-306."
   - "Fortuna G, et al. Recovery time and adverse effects of midazolam and propofol in pediatric conscious sedation. Pediatr Dent. 2010;32(5):424-428."
   - "US Food and Drug Administration. Guidance for Informed Consent. 2016."
+last_reviewed: 2026-12-02
 ---
 Knowing what to expect with anesthesia helps you feel more confident about your dental appointment. Your dentist considers many factors when choosing which type of anesthesia works best for you and your procedure. This guide explains what goes into that decision, how to prepare, and what happens during recovery.
 

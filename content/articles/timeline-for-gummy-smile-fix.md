@@ -40,6 +40,7 @@ slug: timeline-for-gummy-smile-fix
 subcategory: Cosmetic Overview
 subcategory_slug: overview-cosmetic
 title: 'Gummy Smile Correction: Etiology, Treatment Modalities'
+last_reviewed: 2026-12-02
 ---
 ## What Is a Gummy Smile?
 

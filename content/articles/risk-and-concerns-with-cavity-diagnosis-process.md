@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/15667547
   - title: "Lussi A, Imwinkelried S, Pitts N, Longbottom C, Reich E. Performance and reproducibility of a laser fluorescence system for detection of occlusal caries in vitro. Caries Res. 1999;33(4):261-266."
     url: https://pubmed.ncbi.nlm.nih.gov/10343087
+last_reviewed: 2026-12-02
 ---
 ## How Your Dentist Finds Cavities and Why Early Detection Matters
 

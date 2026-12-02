@@ -14,6 +14,7 @@ references:
   - "Sari S, Akay E. Determination of the maxillary midline diastema closing methods. Niger J Clin Pract. 2015;18(5):699-705."
   - "Freitas KM, Janson G, de Freitas MR, Pinzan A, Henriques JF. Posttreatment stability of anterior open bite and overbite. Am J Orthod Dentofacial Orthop. 2004;125(6):715-722."
   - "Joondeph DR. Long-term stability of dental relationships after orthodontic treatment. Angle Orthod. 2003;73(2):104-120."
+last_reviewed: 2026-12-02
 ---
 ## What Causes the Gaps Between Your Front Teeth?
 

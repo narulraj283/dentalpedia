@@ -43,6 +43,7 @@ slug: pterygoid-implant-deep-jaw-bone-implant
 subcategory: Implant Overview
 subcategory_slug: overview-implants
 title: 'Pterygoid Implants: Deep Jaw Bone'
+last_reviewed: 2026-12-02
 ---
 ## When Your Upper Back Jaw Doesn't Have Enough Bone
 

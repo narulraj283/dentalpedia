@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/29037877
   - title: "Tan EK, Ho SC, Tan LC, et al. Botulinum toxin improves quality of life in patients with bruxism unresponsive to oral splints. J Neurol. 2004;251(2):143-147."
     url: https://pubmed.ncbi.nlm.nih.gov/14991350
+last_reviewed: 2026-12-02
 ---
 ## Introduction
 

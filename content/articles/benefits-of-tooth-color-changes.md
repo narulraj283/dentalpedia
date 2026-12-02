@@ -27,6 +27,7 @@ slug: benefits-of-tooth-color-changes
 subcategory: General Overview
 subcategory_slug: overview-general
 title: Tooth Color Changes - Diagnosis, Classification
+last_reviewed: 2026-12-02
 ---
 ## Why Your Teeth Are Changing Color: What It Means and What to Do
 

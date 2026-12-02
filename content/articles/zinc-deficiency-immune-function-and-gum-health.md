@@ -29,6 +29,7 @@ references:
     url: "https://pubmed.ncbi.nlm.nih.gov/31849638/"
   - title: "Dietary Zinc Intake and Systemic Periodontal Disease: Cross-Sectional and Intervention Studies"
     url: "https://pubmed.ncbi.nlm.nih.gov/26357856/"
+last_reviewed: 2026-12-02
 ---
 Your gums need zinc to stay healthy, and if your body is low on this critical nutrient, your gums suffer—sometimes dramatically. Zinc isn't glamorous like vitamin C or calcium, but it's absolutely essential for your immune system and for your body to heal wounds, including damage in your mouth. Research shows that people with low zinc have significantly worse gum disease that progresses faster and responds poorly to treatment. If you have gum problems that don't seem to improve despite good oral care, zinc deficiency could be the missing piece in your treatment plan.
 

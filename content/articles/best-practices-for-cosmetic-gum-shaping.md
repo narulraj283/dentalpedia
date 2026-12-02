@@ -21,6 +21,7 @@ references:
   - "Eghbali A, Sarramea SA. Supracrestal gingival tissue: A classification. J Periodontol. 2000;71(9):1389-1398."
   - "Olsson M, Lindhe J, Marinello CP. On the relationship between crown form and gingival health: An experimental study in the dog. J Clin Periodontol. 1993;20(7):520-526."
   - "Nart J, Valles C, Mareque S, et al. Periodontal and implant-related microbiome in smokers and non-smokers. J Periodontol. 2020;91(1):40-51."
+last_reviewed: 2026-12-02
 ---
 ## The Role of Gums in Your Smile
 

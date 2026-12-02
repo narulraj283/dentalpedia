@@ -41,6 +41,7 @@ slug: lingual-braces-hidden-behind-the-teeth-alignment
 subcategory: Orthodontic Overview
 subcategory_slug: overview-ortho
 title: 'Lingual Braces: Invisible Alignment Behind Your Teeth'
+last_reviewed: 2026-12-02
 ---
 ## What Are Lingual Braces?
 

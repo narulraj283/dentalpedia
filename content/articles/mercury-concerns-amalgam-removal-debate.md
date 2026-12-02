@@ -29,6 +29,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/24949892
   - title: "Biomarkers of Mercury Toxicity in Chronically Exposed Populations"
     url: https://www.ncbi.nlm.nih.gov/pubmed/18989539
+last_reviewed: 2026-12-02
 ---
 Some people want to remove silver (amalgam) fillings to reduce mercury, even if the fillings still work. This is a hotly debated issue. Some patients say removal helps them feel better. Others wonder if the cost and risk is worth it. Research shows this is complicated—we need to weigh concerns against the reality of what removal does.
 

@@ -19,6 +19,7 @@ references:
   - "George A, Muthu MS, Srikanthi P, et al. Periodontal disease and pre-eclampsia: an emerging link? J Periodontol Implant Sci. 2016;46(1):14-22."
   - "Miyazaki H, Yamashita Y, Shimazaki Y, et al. Periodontal condition of pregnant women assessed by CPITN. J Clin Periodontol. 1991;18(10):751-754."
   - "Bobetsis YA, Graziani F, Güntsch A, et al. Dental plaque and systemic inflammation associated with pregnancy. Basic Res Cardiol. 2011;106(2):273-282."
+last_reviewed: 2026-12-02
 ---
 Pregnancy brings many changes to your body, and your mouth is no exception. If you're pregnant and suddenly notice that your gums are redder, puffier, or bleed more easily when you brush, you might have gestational gingivitis—inflammation of your gums that's triggered by pregnancy hormones. It's common, usually temporary, and very manageable. Understanding what's happening and how to take care of your teeth and gums during pregnancy helps protect both your health and your developing baby.
 

@@ -10,6 +10,7 @@ reviewer_specialty: Cosmetic and Restorative Dentistry
 subcategory: Cosmetic Overview
 subcategory_slug: overview-cosmetic
 reviewed: true
+last_reviewed: 2026-12-02
 ---
 Your teeth are discolored, but is it a surface stain from coffee, or deep discoloration from aging or medication? Treatment depends entirely on what type of staining you have. Surface stains respond beautifully to whitening; deep stains often need different approaches entirely.
 

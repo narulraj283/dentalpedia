@@ -19,6 +19,7 @@ references:
   - "Kaiser Family Foundation. Employee Health Benefits Survey. 2023."
   - "Cunningham LM. The Importance of Annual Maximum Review. Dent Econ. 2021;111(2):45-53."
   - "Sullivan DR. Financial Planning and Dental Insurance Coordination. Prac Mgmt Notes. 2020;28(3):112-126."
+last_reviewed: 2026-12-02
 ---
 Dental insurance annual maximums sound straightforward until you actually need significant dental work. Suddenly, your $1,000 limit seems tiny when you need a root canal ($1,200), crown ($1,500), and scaling ($500). Understanding how annual maximums work, why they've barely changed in 50 years, and how to strategically plan treatment helps you make informed financial decisions about your dental care.
 

@@ -16,6 +16,7 @@ references:
   - "Barrera LM, Gutiérrez MJ. Factors Related to Extended Treatment Time in Patients With Class II Division 1 Malocclusion. Am J Orthod Dentofacial Orthop. 2012;142(1):70-82."
   - "Bishara SE. Textbook of Orthodontics. Philadelphia: W.B. Saunders Company; 2001."
   - "Ong E, Ho C. Efficiency of Orthodontic Treatment With Self-Ligating Brackets. J Orthod. 2010;37(3):170-179."
+last_reviewed: 2026-12-02
 ---
 ## How Long Will Your Orthodontic Treatment Take?
 

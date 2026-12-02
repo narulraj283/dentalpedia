@@ -21,6 +21,7 @@ references:
   - "Pimenta LAF, Navarro MFL. Clinical evaluation of composite resin restorations in Class III and Class IV lesions. Braz Dent J. 2012;23(6):632-638."
   - "Mount GJ, Hume WR. Preservation and Restoration of Tooth Structure. 3rd ed. London: Mosby; 2005."
   - "Poggio CE, Dostal M, Schriber S, et al. Clinical outcome of tooth-colored restorations at 5 and 10 years post-insertion. Oper Dent. 2017;42(1):1-10."
+last_reviewed: 2026-12-02
 ---
 ## You Don't Have to Extract a Chipped Tooth
 

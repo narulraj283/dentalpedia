@@ -10,6 +10,7 @@ reviewer_specialty: Orofacial Myology
 subcategory: Orthodontic Overview
 subcategory_slug: overview-ortho
 reviewed: true
+last_reviewed: 2026-12-02
 ---
 Tongue thrust is a swallowing habit that affects your teeth and speech, but it can be relearned. The good news? Exercises fix the problem in about 75-90% of people who practice consistently. Here's how to retrain your swallowing in simple steps that actually work.
 

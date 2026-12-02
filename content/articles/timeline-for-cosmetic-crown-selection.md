@@ -39,6 +39,7 @@ slug: timeline-for-cosmetic-crown-selection
 subcategory: Prosthodontic Overview
 subcategory_slug: overview-prostho
 title: Crown Material Selection for Esthetic Zones
+last_reviewed: 2026-12-02
 ---
 ## Understanding Your Crown Options
 

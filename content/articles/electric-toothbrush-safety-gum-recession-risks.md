@@ -29,6 +29,7 @@ slug: electric-toothbrush-safety-gum-recession-risks
 subcategory: Brushing, Flossing & Hygiene
 subcategory_slug: brushing-flossing
 title: 'Electric Toothbrush Safety: Mitigating Gum Recession'
+last_reviewed: 2026-12-02
 ---
 ## Electric Toothbrushes: Benefits and Risks
 

@@ -17,6 +17,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/28883831
   - title: "Patient compliance with elastic wear in orthodontics"
     url: https://www.ncbi.nlm.nih.gov/pubmed/26439738
+last_reviewed: 2026-12-02
 ---
 If your orthodontist has given you rubber bands to wear with your braces, they might seem like a small detail, but they're actually crucial for correcting your bite. These rubber bands, called intermaxillary elastics or sometimes just "rubber bands," connect your upper and lower braces and pull your teeth in specific directions. Your compliance with wearing them exactly as directed significantly affects your treatment timeline and results.
 

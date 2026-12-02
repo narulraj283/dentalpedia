@@ -21,6 +21,7 @@ references:
   - "Springer NC, et al. Motivations, concerns, and expectations about the cosmetic use of botulinum toxin injections. Aesthetic Surg J. 2001;21(2):119-127."
   - "Griffen CB. Special needs of the pediatric patient in esthetic dentistry. Dent Clin North Am. 2011;55(2):299-307."
   - "Newman GV. Esthetic considerations in restorative dentistry. Dent Clin North Am. 1976;20(2):253-272."
+last_reviewed: 2026-12-02
 ---
 ## Your Cosmetic Consultation: What to Expect and What's Realistic
 

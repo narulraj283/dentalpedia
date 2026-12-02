@@ -19,6 +19,7 @@ references:
   - "Vertucci FJ. Root canal anatomy of the human permanent teeth. Oral Surg Oral Med Oral Pathol. 1984;58(5):589-599."
   - "Paqué F, Marending M, Attin T. Potential of ultrasonic activation to enhance outcomes of periapical surgery. J Endod. 2007;33(4):353-356."
   - "Tronstad L, Asbjornsen K, Doving L, et al. Influence of coronal restorations on the periapical health of endodontically treated teeth. Endod Dent Traumatol. 2000;16(5):218-221."
+last_reviewed: 2026-12-02
 ---
 ## The Foundation of Successful Root Canals
 

@@ -21,6 +21,7 @@ references:
   - "Kaur M, Singh H, Dhillon JS, et al. Esthetic and functional outcome of porcelain fused to metal complete dentures. J Clin Diagn Res. 2014;8(5):ZC40-ZC45."
   - "Brägger U, Schmid B, Aeschlimann B, et al. Biological and radiological changes at implants supporting fixed partial dentures with synchronous occlusal loading. Clin Oral Implants Res. 2001;12(5):488-496."
   - "Carr AB. Comparison of softtissue (dental implant) and hardtissue (tooth root) ankylosis. Implant Dent. 1996;5(2):125-131."
+last_reviewed: 2026-12-02
 ---
 ## Three Main Options for Missing Teeth
 

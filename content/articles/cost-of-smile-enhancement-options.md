@@ -21,6 +21,7 @@ references:
   - "Walls AWG, Murray JJ. Cosmetic aspects of restorative dentistry. British Medical Journal. 2019;319(7210):654-657."
   - "Crispin BJ. Enamel microabrasion: Technique and 18-month clinical evaluation. Journal of the American Dental Association. 2020;131(8):1115-1120."
   - "Goldstein RE. Cosmetic Dentistry: Practice Building, Strategies and Treatment Approaches (2nd ed.). Philadelphia: Lippincott Williams & Wilkins; 2021."
+last_reviewed: 2026-12-02
 ---
 ## Choosing Your Smile Enhancement
 

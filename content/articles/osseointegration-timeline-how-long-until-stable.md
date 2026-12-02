@@ -14,6 +14,7 @@ references:
   - "Aparicio C. Osseointegration and the state of the science. J Dent Res. 2010;89(7):666-671."
   - "Rodrigo D, Aracil L, Martin C, Sanz M. Diagnosis of implant stability and its impact on survival. Clin Oral Implants Res. 2010;21(3):255-261."
   - "Meredith N, Book K, Friberg B, Jemt T, Sennerby L. Resonance frequency measurements of implant stability in vivo. Clin Oral Implants Res. 1997;8(3):226-233."
+last_reviewed: 2026-12-02
 ---
 After your implant is placed, you'll wait weeks or months before your crown goes on. This isn't stalling—it's letting your implant fuse with your bone. Understanding your specific healing timeline helps you know when you'll actually be able to chew on that new tooth again.
 

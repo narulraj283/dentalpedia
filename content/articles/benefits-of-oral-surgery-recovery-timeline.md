@@ -21,6 +21,7 @@ references:
   - "Bucci TA, et al. Herpetic replantation and revascularization of primary molars. Pediatric Dentistry. 2003;25(3):281-285."
   - "Norton MR, et al. A prospective, randomized clinical trial of three surgical techniques for placement of single dental implants. Journal of Oral and Maxillofacial Surgery. 2012;40(2):176-183."
   - "Froum SJ, et al. Clinical evaluation of a biodegradable synthetic bone replacement graft material in the treatment of peripheral osseous defects. Journal of Periodontology. 2002;73(12):1419-1426."
+last_reviewed: 2026-12-02
 ---
 Oral surgery recovery takes time, but knowing what to expect helps you plan ahead and understand what's normal versus what needs attention. Different procedures have different timelines. Here's what actually happens as you heal.
 

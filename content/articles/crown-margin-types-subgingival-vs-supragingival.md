@@ -19,6 +19,7 @@ references:
   - "Parkinson CF. Factors that affect the periodontal prognosis. Dent Clin North Am. 1976;20(3):519-537."
   - "Waerhaug J, Heloe LA. Effect on the gingiva of restorations with margins at and below the cemento-enamel junction. J Clin Periodontol. 1977;4(1):12-21."
   - "Sorensen BD. Periodontal considerations of crown and bridge design. In: Clark JW, ed. Clinical Dentistry. Harper & Row; 1986:1-14."
+last_reviewed: 2026-12-02
 ---
 When your dentist recommends a crown, they'll have to decide where the edge of the crown will sit relative to your gum line. This decision—whether to place the edge above your gum (supragingival), at your gum line, or below your gum (subgingival)—affects how long your crown lasts and how healthy your gum stays. Let's explore the pros and cons of each approach.
 

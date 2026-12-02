@@ -30,6 +30,7 @@ slug: child-toothbrush-age-appropriate-sizes-and-features
 subcategory: Pediatric Overview
 subcategory_slug: overview-pediatric
 title: 'Choosing a Child Toothbrush: Age-Appropriate Sizes'
+last_reviewed: 2026-12-02
 ---
 Picking the right toothbrush for your child might seem simple, but the size and bristle design actually make a big difference in how well kids clean their teeth. Using an inappropriate toothbrush can make brushing uncomfortable or ineffective. Here's what you need to know about selecting toothbrushes for children at different ages.
 

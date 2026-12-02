@@ -21,6 +21,7 @@ references:
   - "Bromley SM. Smell and taste disorders: a primary care approach. American Family Physician. 2000;61(2):427-436."
   - "Rolls ET. Sensory processing in the brain related to the control of food intake. Proceedings of the Nutrition Society. 2007;66(1):96-112."
   - "Cowart BJ. Taste and smell in the elderly. Seminars in Hearing. 1996;17(2):129-141."
+last_reviewed: 2026-12-02
 ---
 ## Why Food Tastes Different as You Age
 

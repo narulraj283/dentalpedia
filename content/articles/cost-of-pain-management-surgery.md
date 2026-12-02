@@ -18,6 +18,7 @@ references:
   - "Joshi GP, Ogunnaike BO. Consequences of Inadequate Postoperative Pain Relief and Chronic Persistent Postoperative Pain. Anesthesiol Clin North America. 2005;23(1):21-36."
   - "Carr DB, Goudas LC. Acute Pain. Lancet. 1999;353(9169):2051-2058."
   - "Hersh EV, Giannakopoulos H. Nonsteroidal Anti-Inflammatory Drugs for Postoperative Dental Pain. J Am Dent Assoc. 1992;123(9):46-52."
+last_reviewed: 2026-12-02
 ---
 ## Managing Pain During and After Oral Surgery
 

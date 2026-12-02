@@ -19,6 +19,7 @@ references:
   - "Levine RA, et al. Soft tissue augmentation procedures for enhancing esthetic implant therapy. J Evid Based Dent Pract. 2014;14:164-177."
   - "de Wijs FL, Cune MS. Periodontal ligament preservation during implant therapy: a paradox? Eur J Oral Implantol. 2010;3(3):233-244."
   - "Sanz M, Brägger U. Surgical and implant techniques for soft tissue management. Periodontol 2000. 2010;54(1):157-180."
+last_reviewed: 2026-12-02
 ---
 ## Dental Implants: What Are the Real Success Rates?
 

@@ -19,6 +19,7 @@ references:
   - "Zissis AJ, et al. Retention of denture adhesives in vivo. Journal of Prosthodontics. 2000;9(2):65-71."
   - "Patil PG, et al. A randomized clinical trial comparing conventional denture adhesive and a novel double-sided denture adhesive pad. Journal of Prosthetic Dentistry. 2013;110(2):97-103."
   - "Aasen TO, et al. Clinical evaluation of the effect of denture adhesive on perceived denture retention and stability. Gerodontology. 2016;33(2):206-213."
+last_reviewed: 2026-12-02
 ---
 Many people with dentures wonder whether they should be using adhesive, and if so, how to apply it properly. The answer depends on how well your dentures fit and how much they slip during eating and talking. Understanding when adhesive is necessary and how to use it correctly helps you get the most benefit.
 

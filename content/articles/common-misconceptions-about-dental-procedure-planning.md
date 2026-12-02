@@ -19,6 +19,7 @@ references:
   - Hirschfeld L, et al. Radiographic and clinical findings in long-term periodontal disease progression. Journal of Periodontology. 1992;63(4):322-330.
   - Papapanou PN, et al. Periodontitis: Consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. Journal of Clinical Periodontology. 2018;45(S20):S162-S170.
   - Preshaw PM, et al. Periodontitis and cardiovascular disease: a systematic review and meta-analysis. Archives of Internal Medicine. 2010;170(3):264-270.
+last_reviewed: 2026-12-02
 ---
 When you visit the dentist for a procedure, you might wonder: Why does my dentist want to take X-rays? Learning more about [Cavity Formation Process Complete Guide](/article/cavity-formation-process-complete-guide.html) can help you understand this better. Why aren't we jumping straight to treatment? What's all this talk about "risk" and "staging"? Let's clear up some common misunderstandings about how dentists plan dental treatment.
 

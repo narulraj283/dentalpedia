@@ -31,6 +31,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/20176282
   - title: "Treatment Response and Maintenance Therapy Intervals in Localized versus Generalized Periodontitis"
     url: https://www.ncbi.nlm.nih.gov/pubmed/19775142
+last_reviewed: 2026-12-02
 ---
 ## Two Different Patterns of Gum Disease
 

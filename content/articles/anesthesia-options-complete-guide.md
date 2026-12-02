@@ -19,6 +19,7 @@ references:
   - "Malamed SF. Handbook of Local Anesthesia. Mosby; 2012."
   - "Pippi R, et al. Anesthesia and sedation in pediatric dentistry: a review. Eur Rev Med Pharmacol Sci. 2016;20(Suppl 1):61-68."
   - "Benedetti G, et al. Nitrous oxide: a review of its effectiveness and safety as an anxiolytic agent. General Dentistry. 2009;57(3):210-220."
+last_reviewed: 2026-12-02
 ---
 About 1 in 5 people avoid dental care because they're scared of pain. This fear—called dental anxiety or odontophobia—is legitimate and more common than you might think. The good news?
 

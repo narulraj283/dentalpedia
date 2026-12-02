@@ -31,6 +31,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/21955705
   - title: "Clinical longevity of composite resin restorations using layering techniques"
     url: https://www.ncbi.nlm.nih.gov/pubmed/23234008
+last_reviewed: 2026-12-02
 ---
 ## Introduction
 

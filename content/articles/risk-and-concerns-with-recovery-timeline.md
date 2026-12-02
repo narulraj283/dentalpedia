@@ -47,6 +47,7 @@ slug: risk-and-concerns-with-recovery-timeline
 subcategory: Surgical Overview
 subcategory_slug: overview-surgery
 title: Risk and Concerns with Recovery Timeline
+last_reviewed: 2026-12-02
 ---
 ## Understanding Recovery Times After Dental Surgery
 

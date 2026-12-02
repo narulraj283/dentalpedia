@@ -21,6 +21,7 @@ references:
   - "Pietrobelli A, et al. Microbial biofilm development on denture surfaces. Quintessence Int. 2020;51(7):576-583."
   - "Abdelaziz A, et al. Antimicrobial effectiveness of denture cleaning solutions. J Prosthet Dent. 2021;125(4):574-581."
   - "Meeuwisse JPC, et al. Patient education and denture hygiene compliance outcomes. J Prosthet Dent. 2023;129(3):336-343."
+last_reviewed: 2026-12-02
 ---
 Good denture hygiene prevents infections and keeps both your dentures and your mouth healthy. Learning more about [Denture Care and Maintenance Daily Cleaning and Storage](/article/denture-care-and-maintenance-daily-cleaning-and-storage.html) can help you understand this better. Poor denture hygiene can cause denture stomatitis (a yeast infection under the denture), bad odors, staining, and gum problems. Learning proper cleaning techniques protects your oral health.
 

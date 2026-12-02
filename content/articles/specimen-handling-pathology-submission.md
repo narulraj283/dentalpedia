@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/15618658
   - title: "Otis CN. Patient safety and specimen handling. Adv Anat Pathol. 2005;12(5):261-264."
     url: https://pubmed.ncbi.nlm.nih.gov/16118584
+last_reviewed: 2026-12-02
 ---
 ## Understanding Why Your Biopsy Specimen Matters
 
