@@ -19,6 +19,7 @@ references:
   - "Marsh PD. Dental plaque as a microbial biofilm. Caries Res. 2004;38(3):204-211."
   - "Ekstrand KR, Ricketts DN, Kidd EA. Reproducibility and accuracy of three methods for assessment of demineralized and remineralized caries lesions in vitro. Caries Res. 1997;31(3):224-231."
   - "Duckworth R. The teeth and systemic disease. Dent Update. 2003;30(1):6-13."
+last_reviewed: 2027-01-01
 ---
 ## Three Pillars of Cavity Prevention
 

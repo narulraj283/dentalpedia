@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/25888361
   - title: "Ono K, Shibuya Y, Susarla SM, Kallmes DF. Adverse events associated with third molar surgery: a retrospective cohort analysis of 9932 cases. Int J Oral Maxillofac Surg. 2018;47(1):72-76."
     url: https://pubmed.ncbi.nlm.nih.gov/28935485
+last_reviewed: 2027-01-01
 ---
 ## Why Your Dentist Might Recommend Surgical Extraction
 

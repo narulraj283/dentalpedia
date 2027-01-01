@@ -19,6 +19,7 @@ references:
   - DeLucia E. Applied dental anatomy of the anterior teeth: esthetics and function. Am J Orthod. 2005;127(4):369-382.
   - McNamara JA Jr. The roles of functional appliances in non-extraction treatment. Semin Orthod. 2002;8(2):102-114.
   - Mulay S. Esthetic smile analysis: a systematic review. Int J Dent Oral Sci. 2015;2(8):1159-1167.
+last_reviewed: 2027-01-01
 ---
 ## Starting the Smile Makeover Journey: The Consultation
 

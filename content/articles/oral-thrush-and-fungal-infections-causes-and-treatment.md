@@ -20,7 +20,7 @@ slug: oral-thrush-and-fungal-infections-causes-and-treatment
 subcategory: Oral Infections
 subcategory_slug: oral-infections
 title: 'Oral Thrush and Fungal Infections: Causes and Care'
-last_reviewed: 2026-12-02
+last_reviewed: 2027-01-01
 ---
 ## What Is Oral Thrush?
 

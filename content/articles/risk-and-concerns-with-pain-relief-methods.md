@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/17909209
   - title: "Wynn RL. Oral drug interactions. General Dentistry. 2010;58(2):120-129."
     url: https://pubmed.ncbi.nlm.nih.gov/20349782
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

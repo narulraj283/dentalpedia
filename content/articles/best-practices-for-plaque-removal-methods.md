@@ -21,6 +21,7 @@ references:
   - "Preus HR, Scheie AA, Halse AK, Johansen JR, Helgeland K. Healing of periodontal lesions following 2 years of chlorhexidine therapy. Scand J Dent Res. 1993;101(1):23-28."
   - "Needleman I, Worthington HV, Giedrys-Leeper E, Tucker R. Guided tissue regeneration of periodontal intrabony defects: a systematic review. J Periodontal Res. 2002;37(5):380-388."
   - "Al-Mallah JE, Saleh SA. Comparison of the effectiveness of mechanical toothbrushing and electric toothbrushing on the removal of plaque. Saudi Dent J. 2020;32(3):137-144."
+last_reviewed: 2027-01-01
 ---
 ## What Is Plaque and Why Should You Care?
 

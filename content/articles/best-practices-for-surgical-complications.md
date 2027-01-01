@@ -19,6 +19,7 @@ references:
   - "Collin YM, Kolokotronis A. Management of post-operative hemorrhage in oral surgery. Oral Surg Oral Med Oral Pathol Oral Radiol. 2023;135(2):145-160."
   - "Kwon M, Aizman M, Dunn W. Recognition of life-threatening complications: intraoperative and postoperative considerations. Oral Maxillofac Surg Clin North Am. 2023;35(4):533-545."
   - "Chiapasco M, Rossoni G, Corbella S. Incidence and management of implant failures and complications. Periodontol 2000. 2023;37:203-226."
+last_reviewed: 2027-01-01
 ---
 ## Prevention Is Better Than Treatment
 

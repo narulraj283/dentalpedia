@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/24274069
   - title: "Lussi A, Schaffner M, Hotz P, et al. Dental erosion in children from high-fluoride areas and in children with high dietary acid intakes. Journal of Dental Research. 1997;76(4):836-843."
     url: https://pubmed.ncbi.nlm.nih.gov/9126178
+last_reviewed: 2027-01-01
 ---
 ## Why This Matters for Your Health
 

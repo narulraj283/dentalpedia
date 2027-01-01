@@ -21,6 +21,7 @@ references:
   - "Thiryayi SA, Thiryayi SA. Efficacy of clear aligners in mixed dentition. J Dent Oral Hyg. 2010;2(5):62-68."
   - "Tucker S, Braunitzer G, Wermuth D, et al. Patient satisfaction and clinical efficacy of Invisalign in the adult orthodontic patient. J Dent Educ. 2008;72(8):948-954."
   - "Weir T. Clear aligners in orthodontic tooth movement. Aust Dent J. 2017;62(S1):58-62."
+last_reviewed: 2027-01-01
 ---
 ## Making Clear Aligners Work: A Complete Guide to Treatment Success
 

@@ -21,6 +21,7 @@ references:
   - "Trope M. Clinical management of the avulsed tooth: present strategies and future directions. Dent Traumatol. 2002;18(1):1-11."
   - "Waterhouse PJ, Nunn JH, Whitworth JM. Traumatized permanent teeth: diagnosis and management. Dent Update. 2001;28(8):400-407."
   - "Lustig JP, Nance R, Brin I. Orthodontic correction of fractured anterior teeth following trauma. Am J Orthod Dentofacial Orthop. 1999;115(4):405-411."
+last_reviewed: 2027-01-01
 ---
 ## How Common Are Broken Teeth?
 

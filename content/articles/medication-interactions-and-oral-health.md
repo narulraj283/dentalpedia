@@ -29,6 +29,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/23060356
   - title: "Corticosteroid Use and Oral Candidiasis in Long-Term Therapy"
     url: https://www.ncbi.nlm.nih.gov/pubmed/20086395
+last_reviewed: 2027-01-01
 ---
 Many medicines needed for your overall health can create unexpected side effects in your mouth. Dry mouth, gum swelling, increased cavity risk, and oral infections are among the problems medicines can cause. If you take any regular medicines, your dentist needs to know about them. Understanding these medicine effects helps you prepare for dental treatment and adjust your home care to maintain oral health despite the side effects.
 

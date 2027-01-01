@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/4721065
   - title: "American Dental Association. Infection Control in Dentistry. Chicago: American Dental Association; 2015."
     url: https://pubmed.ncbi.nlm.nih.gov/27015809
+last_reviewed: 2027-01-01
 ---
 ## Tetanus and Dental Injuries
 

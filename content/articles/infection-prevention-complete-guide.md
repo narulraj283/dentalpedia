@@ -31,6 +31,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/30255851
   - title: "Salivary antimicrobial peptides and natural defenses against oral pathogens"
     url: https://www.ncbi.nlm.nih.gov/pubmed/29360262
+last_reviewed: 2027-01-01
 ---
 Preventing dental infections is far easier than treating them. Whether you're concerned about cavities, gum disease, or complications after oral surgery, taking steps to prevent infection protects your smile and your overall health. This comprehensive guide covers practical prevention strategies you can use every day, plus understanding when professional help matters. Learning more about [Risk and Concerns with Gum Disease Prevention](/article/risk-and-concerns-with-gum-disease-prevention.html) can help you understand this better.
 

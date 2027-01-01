@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/21932805
   - title: "Tooth whitening: current results and research implications. Journal of Evidence-Based Dental Practice. 2015;15(1):18-24."
     url: https://pubmed.ncbi.nlm.nih.gov/25597043
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

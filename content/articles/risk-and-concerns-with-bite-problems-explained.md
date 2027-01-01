@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/14964432
   - title: "Nunn JH, Gordon PH, Morris AJ, Pine CM, Walker A. Dental neglect and its relationship to children's dental health-a multi-factorial analysis. Community Dent Health. 2003;20(3):161-166."
     url: https://pubmed.ncbi.nlm.nih.gov/14696737
+last_reviewed: 2027-01-01
 ---
 ## Why Your Bite Matters: Problems Beyond Crooked Teeth
 

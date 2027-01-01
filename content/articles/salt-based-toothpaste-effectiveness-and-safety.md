@@ -46,6 +46,7 @@ slug: salt-based-toothpaste-effectiveness-and-safety
 subcategory: Holistic Overview
 subcategory_slug: overview-holistic
 title: Salt Based Toothpaste Effectiveness and Safety
+last_reviewed: 2027-01-01
 ---
 ## Natural Toothpastes: Separating Science From Marketing
 

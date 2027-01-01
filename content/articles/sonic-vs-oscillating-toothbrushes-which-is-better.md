@@ -50,6 +50,7 @@ slug: sonic-vs-oscillating-toothbrushes-which-is-better
 subcategory: Brushing, Flossing & Hygiene
 subcategory_slug: brushing-flossing
 title: Sonic vs Oscillating Toothbrushes - Which Is Better
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

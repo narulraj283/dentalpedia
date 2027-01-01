@@ -26,6 +26,7 @@ slug: benefits-of-teeth-whitening-results
 subcategory: Cosmetic Overview
 subcategory_slug: overview-cosmetic
 title: Teeth Whitening Results - Evidence-Based Outcomes
+last_reviewed: 2027-01-01
 ---
 ## Teeth Whitening: What You Can Realistically Expect
 

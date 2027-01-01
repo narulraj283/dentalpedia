@@ -19,6 +19,7 @@ references:
   - "Sachan K, Saxena P, Prabhat K. A comprehensive review on different types of removable appliances in pediatric dentistry. World J Dent. 2015;6(1):40-46."
   - "Hennessy BL, Al-Awadhi EA. Invisalign treatment of a severe anterior open bite. Angle Orthod. 2011;81(3):503-510."
   - "Flores-Mir C, Chesters RG, Sondergaard JO, et al. Plaque accumulation on bonded brackets: a comparison of a new technique with two conventional techniques. Angle Orthod. 2002;72(2):105-110."
+last_reviewed: 2027-01-01
 ---
 ## Why Your Aligners Need Daily Cleaning
 

@@ -29,6 +29,7 @@ slug: extrusion-trauma-pulled-out
 subcategory: Surgical Overview
 subcategory_slug: overview-surgery
 title: 'Traumatic Tooth Extrusion: Luxation Injuries'
+last_reviewed: 2027-01-01
 ---
 ## Understanding Tooth Extrusion Injuries
 

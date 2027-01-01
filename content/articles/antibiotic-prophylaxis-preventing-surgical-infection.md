@@ -19,6 +19,7 @@ references:
   - "Pallasch TJ. How to prescribe antibiotics for odontogenic infections. J Calif Dent Assoc. 2003;31(2):137-144."
   - "Roberts GJ. Dentists are just a white noise since the 2007 NICE guidelines. Br Dent J. 2012;213(1):2-3."
   - "Khan KS, et al. Antibiotic prophylaxis in dentistry: a systematic review and meta-analysis. J Dent Res. 2013;92(2):113-120."
+last_reviewed: 2027-01-01
 ---
 Antibiotic prophylaxis means taking antibiotics before dental procedures to stop infections. It helps protect vulnerable patients. Guidelines have changed a lot—doctors now use antibiotics only for people at highest risk instead of giving them to everyone. This guide explains who needs antibiotics, which procedures require them, what medicines to take, and how to balance infection prevention with antibiotic resistance concerns.
 

@@ -45,6 +45,7 @@ slug: primary-tooth-mobility-when-to-extract
 subcategory: Pediatric Overview
 subcategory_slug: overview-peds
 title: Primary Tooth Mobility When to Extract
+last_reviewed: 2027-01-01
 ---
 ## Why Baby Teeth Fall Out: The Natural Process
 

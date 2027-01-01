@@ -10,6 +10,7 @@ reviewer_specialty: General Dentistry
 subcategory: TMJ & Sleep Overview
 subcategory_slug: overview-tmj-sleep
 reviewed: true
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

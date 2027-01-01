@@ -19,6 +19,7 @@ references:
   - "Carranza FA, Newman MG, Takei HH, et al. Periodontology Clinical Practice and Research. 12th ed. Saunders Elsevier; 2015."
   - "Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and disease. J Clin Periodontol. 2018;45(S20):S9-S16."
   - "O'Neill GM, Brock P. Efficacy of a sonic scaler and a mechanical curette in supragingival plaque removal. J Clin Periodontol. 1994;21(9):562-568."
+last_reviewed: 2027-01-01
 ---
 ## What Is Supragingival Calculus?
 

@@ -17,6 +17,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/28883831
   - title: "Water flossing and plaque removal effectiveness"
     url: https://www.ncbi.nlm.nih.gov/pubmed/26439738
+last_reviewed: 2027-01-01
 ---
 If traditional floss frustrates you—it shreds, gets stuck, or you just can't get the hang of it—you're not alone. The good news is floss is far from your only option for cleaning between your teeth. Several tools work better for different people and different tooth sizes. Finding what works for you matters because cleaning between teeth prevents gum disease and cavities between teeth, where your toothbrush can't reach.
 

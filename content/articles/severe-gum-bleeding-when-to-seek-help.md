@@ -27,6 +27,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/1447616
   - title: "Lowry RB, Renfrew L. Genetically determined bleeding disorders and oral manifestations. J Can Dent Assoc. 1995;61(8):676-682."
     url: https://pubmed.ncbi.nlm.nih.gov/7634283
+last_reviewed: 2027-01-01
 ---
 ## Understanding When Gum Bleeding Is Serious
 

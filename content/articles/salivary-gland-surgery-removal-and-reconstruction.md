@@ -43,6 +43,7 @@ slug: salivary-gland-surgery-removal-and-reconstruction
 subcategory: Surgical Overview
 subcategory_slug: overview-surgery
 title: Salivary Gland Surgery Removal and Reconstruction
+last_reviewed: 2027-01-01
 ---
 ## Understanding Salivary Gland Surgery
 

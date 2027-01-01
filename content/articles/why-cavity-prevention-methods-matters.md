@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/26890556
   - title: "Prevention-focused dental practice models and patient outcomes"
     url: https://pubmed.ncbi.nlm.nih.gov/27550098
+last_reviewed: 2027-01-01
 ---
 Cavities are one of the most common human diseases, affecting nearly one-third of the world's population. Despite being largely preventable, cavities cost millions of dollars in treatment every year. The irony is that prevention proves far less expensive, less invasive, and more effective than treating cavities after they develop. Yet many people view prevention as optional and cavities as an inevitable fact of life. Understanding why cavity prevention methods matter—both for your wallet and your long-term health—transforms prevention from something you think you should do into something you genuinely want to do.
 

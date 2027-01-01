@@ -27,6 +27,7 @@ references:
     url: "https://pubmed.ncbi.nlm.nih.gov/23279535/"
   - title: "Long-term Stability of Gum Contouring Outcomes"
     url: "https://pubmed.ncbi.nlm.nih.gov/21976429/"
+last_reviewed: 2027-01-01
 ---
 ## What Makes a Smile "Gummy"
 

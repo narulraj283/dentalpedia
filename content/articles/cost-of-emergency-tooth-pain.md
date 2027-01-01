@@ -21,6 +21,7 @@ references:
   - "Oginni A. Orofacial pain: temporal relationship with systemic disorders. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2016;122(1):34-40."
   - "De Ryck T, Deschepper E, Charlier B, et al. Dental fear and anxiety in children: protective emotional intelligence as a variable. Int J Paediatr Dent. 2016;26(6):402-409."
   - "Martin MD, Vickers RG, Huebner CD, et al. Anxiety and pain levels during intravenous sedation for dental extractions. Spec Care Dentist. 2004;24(5):236-241."
+last_reviewed: 2027-01-01
 ---
 Sudden severe tooth pain sends people to emergency rooms, dentists' offices, and urgent care clinics—costing hundreds or thousands of dollars that could have been prevented. Understanding emergency costs and prevention strategies helps you make smart financial and health decisions when tooth pain strikes.
 

@@ -19,6 +19,7 @@ references:
   - "Schillingburg HT, Sábo S, Whitsett LD. Fundamentals of fixed prosthodontics. Quintessence Publishing. 2012."
   - "Tyas MJ, Anusavice KJ, Frencken JE, et al. Minimal intervention dentistry - a review. Advances in Dental Research. 2012;24(1):19-23."
   - "Wang TM, Hsu JT, Wang JC, et al. Effects of prosthetic materials and surgical techniques on the biomechanical response of abutment teeth and implants. Journal of Prosthodontic Research. 2009;53(3):104-110."
+last_reviewed: 2027-01-01
 ---
 When you're missing one or more teeth, your dentist will discuss treatment options. Three main choices exist: a single crown, a fixed bridge, or an implant-supported restoration. Each has advantages and disadvantages. Understanding how they differ will help you make the best choice for your situation.
 

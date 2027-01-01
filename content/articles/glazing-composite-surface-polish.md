@@ -29,6 +29,7 @@ references:
     url: "https://www.ncbi.nlm.nih.gov/pubmed"
   - title: "Heffernan MJ, Aquilino SA, Dianne S, et al. Relative translucency of six flowable composite resins. J Esthet Restor Dent. 2002;14(2):93-103."
     url: "https://www.ncbi.nlm.nih.gov/pubmed"
+last_reviewed: 2027-01-01
 ---
 ## Why Your Filling Needs to Be Polished Smoothly
 

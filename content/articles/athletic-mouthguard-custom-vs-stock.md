@@ -19,6 +19,7 @@ references:
   - "Stokes, M. J., Petersen, O. D., Andreasen, J. O. (2012). Mouthguard construction from alginate impressions: analysis of fit and retention. Int J Paediatr Dent. 22(4):305-312."
   - "Nagel, G. W., Moussavi, Z. (2012). Estimation of force reduction of various types of mouthguards. Dent Traumatol. 28(6):507-514."
   - "Takeda, T., Ishigami, K., Shimada, A., et al. (2011). Effectiveness of mouthguard in preventing orofacial sports injuries. Dent Traumatol. 27(6):450-455."
+last_reviewed: 2027-01-01
 ---
 If you play contact sports, a mouthguard is essential protection for your teeth. But not all mouthguards are equal. You can buy cheap stock guards for $2-10 at any sporting goods store, or get a custom mouthguard from your dentist for $150-500.
 

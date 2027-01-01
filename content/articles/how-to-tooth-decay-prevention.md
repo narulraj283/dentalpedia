@@ -31,6 +31,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/28971033
   - title: "Early childhood caries: etiology, clinical presentation and prevention strategies"
     url: https://www.ncbi.nlm.nih.gov/pubmed/30416521
+last_reviewed: 2027-01-01
 ---
 ## Understanding How Cavities Develop
 

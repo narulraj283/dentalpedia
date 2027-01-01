@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/26935472
   - title: "Psychological Impact and Rehabilitation Outcomes Following Dental Trauma"
     url: https://pubmed.ncbi.nlm.nih.gov/27634537
+last_reviewed: 2027-01-01
 ---
 ## When You Chip or Knock Out a Tooth: Time Is Everything
 

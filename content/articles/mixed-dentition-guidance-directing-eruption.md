@@ -27,6 +27,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/20020043
   - title: "Functional appliance use in mixed dentition: morphologic changes and treatment stability"
     url: https://www.ncbi.nlm.nih.gov/pubmed/22701589
+last_reviewed: 2027-01-01
 ---
 Mixed dentition is the phase when your child has both baby teeth and permanent teeth—roughly ages 6-12. During this period, your child's teeth undergo dramatic changes as permanent teeth push out baby teeth and establish positions. Early orthodontic guidance during mixed dentition can prevent severe bite problems later, potentially eliminating or simplifying the need for complex braces in adolescence. However, not every child needs early treatment, and understanding which situations warrant treatment helps you make informed decisions.
 

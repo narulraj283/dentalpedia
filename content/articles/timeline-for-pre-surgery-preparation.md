@@ -42,6 +42,7 @@ slug: timeline-for-pre-surgery-preparation
 subcategory: Surgical Overview
 subcategory_slug: overview-surgery
 title: Pre-Surgical Preparation and Patient Optimization
+last_reviewed: 2027-01-01
 ---
 ## Preparing for Your Tooth Extraction Surgery
 

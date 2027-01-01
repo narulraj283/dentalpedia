@@ -37,6 +37,7 @@ slug: rotational-movements-three-dimensional-tooth-control
 subcategory: Orthodontic Overview
 subcategory_slug: overview-ortho
 title: Rotational Movements Three Dimensional Tooth Control
+last_reviewed: 2027-01-01
 ---
 ## Why Your Teeth Move in Multiple Directions at Once
 

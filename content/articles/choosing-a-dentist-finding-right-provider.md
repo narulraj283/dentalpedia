@@ -19,6 +19,7 @@ references:
   - "Gimenez-Abbate JL, et al. Patient-centered outcomes in dental care: Evidence-based selection criteria. Quintessence International. 2023;54(4):320-334."
   - "Tabaei SM, et al. Infection control practices and cross-contamination prevention: Standards for dental offices. Journal of Dental Hygiene. 2023;97(3):215-232."
   - "Stach DJ. Competency-based dental education: Assessing dentist clinical proficiency. Journal of Dental Education. 2023;87(9):1089-1102."
+last_reviewed: 2027-01-01
 ---
 Choosing a dentist is an important healthcare decision. Learning more about [Cavity Formation Process What You Need to Know](/article/cavity-formation-process-what-you-need-to-know.html) can help you understand this better. Many people pick a dentist based on convenience—where they're located or their appointment availability. But the quality of care your dentist provides affects your teeth and overall health for years. Here's how to evaluate dentists systematically to find one that's right for you.
 

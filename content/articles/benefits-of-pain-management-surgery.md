@@ -43,6 +43,7 @@ references:
     year: 2007
     title: "Pain Management: A Fundamental Human Right"
     journal: "Anesthesia & Analgesia"
+last_reviewed: 2027-01-01
 ---
 ## Smart Pain Management for Oral Surgery
 

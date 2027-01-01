@@ -19,6 +19,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/19234526
   - title: "Host immune response modulation in periodontal health"
     url: https://www.ncbi.nlm.nih.gov/pubmed/19934519
+last_reviewed: 2027-01-01
 ---
 Healthy gums are the foundation of healthy teeth. Your gums hold teeth in place, protect the root surface, and seal out bacteria. When gums fail, teeth eventually follow. Maintaining gum health requires daily habits and regular professional attention.
 

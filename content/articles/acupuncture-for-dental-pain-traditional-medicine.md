@@ -19,6 +19,7 @@ references:
   - "Zhang WB, Yang GY, Wang GJ, et al. Acupoint specificity in the treatment of pain. Neuroscience Bulletin. 2014;30(5):851-856."
   - "Wang SM, Kain ZN, White PF. Acupuncture analgesia: I. The scientific basis. Anesthesia & Analgesia. 2008;106(2):602-610."
   - "Zhao ZQ. Neural mechanism underlying acupuncture analgesia. Progress in Neurobiology. 2008;85(4):355-375."
+last_reviewed: 2027-01-01
 ---
 ## What Is Acupuncture?
 

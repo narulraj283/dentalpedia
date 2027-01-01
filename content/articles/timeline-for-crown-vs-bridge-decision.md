@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/11571698
   - title: "Fugazzotto PA. A comparison of the periodontal response to a natural tooth and single-tooth implant: design of the study. Int J Oral Maxillofac Implants. 2001;16(3):343-353."
     url: https://pubmed.ncbi.nlm.nih.gov/11432652
+last_reviewed: 2027-01-01
 ---
 ## Missing a Tooth? Your Options
 

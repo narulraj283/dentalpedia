@@ -19,6 +19,7 @@ references:
   - "Axelsson P, Lindhe J. The significance of maintenance care in the treatment of periodontal disease. J Clin Periodontol. 1981;8(4):281-294."
   - "Van der Weijden F, Campbell SL, Dörfer CE, et al. Safety of oscillating-rotating electric toothbrushes compared to manual toothbrushes: a systematic review. J Clin Periodontol. 2011;38(7):714-724."
   - "Sanz M, Beighton D, Curtis MA, et al. Role of microbial biofilms in the maintenance of oral health and in the development of dental caries and periodontal diseases. Consensus report of group 1 of the Joint EFP/ORCA workshop on the boundaries between caries and periodontal diseases. J Clin Periodontol. 2017;44(S18):S75-S84."
+last_reviewed: 2027-01-01
 ---
 ## The Right Technique: Modified Bass Method
 

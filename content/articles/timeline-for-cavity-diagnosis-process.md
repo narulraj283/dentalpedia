@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/15585816
   - title: "Lussi A, Hack A, Hug I. Detection of approximal caries with a new laser fluorescence device. Caries Res. 2001;35(2):93-98."
     url: https://pubmed.ncbi.nlm.nih.gov/11275667
+last_reviewed: 2027-01-01
 ---
 ## How Dentists Find Cavities
 

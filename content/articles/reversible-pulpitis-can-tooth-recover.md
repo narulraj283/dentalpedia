@@ -17,6 +17,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/26202592
   - title: "Lin LM, et al. Vital pulp therapy: a systematic review and meta-analysis. J Endod. 2019;45(8):910-916."
     url: https://pubmed.ncbi.nlm.nih.gov/31303341
+last_reviewed: 2027-01-01
 ---
 ## What You Should Know
 

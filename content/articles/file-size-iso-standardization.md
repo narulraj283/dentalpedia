@@ -19,6 +19,7 @@ references:
   - "Yun HH, Kim SK. A comparison of the shaping ability of four nickel-titanium rotary instruments in simulated curved canals. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2003;95(5):541-546."
   - "Sattapan B, Nervo GJ, Palamara JEA, et al. Defects in rotary nickel-titanium files: stress concentration, fatigue and fracture. Endod Dent Traumatol. 2000;16(6):250-259."
   - "Strindberg LZ. The dependence of the results of pulp therapy on certain factors. An analytic study based on radiographic and clinical follow-up examination. Acta Odontol Scand. 1956;14(Suppl 21):1-175."
+last_reviewed: 2027-01-01
 ---
 ## Why Standard Sizes Matter
 

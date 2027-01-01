@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/29206768
   - title: "Esthetic Smile Design and Correction of Vertical Maxillary Excess"
     url: https://pubmed.ncbi.nlm.nih.gov/26427719
+last_reviewed: 2027-01-01
 ---
 ## When Too Much Gum Shows in Your Smile
 

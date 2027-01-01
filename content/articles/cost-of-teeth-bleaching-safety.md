@@ -21,6 +21,7 @@ references:
   - "Goldberg M. In vitro and in vivo studies of the effects of bleaching agents on proteins and resins. Compend Contin Educ Dent. 1997;18(7):654-659."
   - "Plotino G, Buono L, Grande NM, et al. Nonvital tooth bleaching: a review of the literature and clinical observations. J Endod. 2008;34(4):394-407."
   - "Bernardon JK, Sartori N, Ballarin A, et al. Clinical performance of vital bleaching techniques. Oper Dent. 2010;35(1):3-10."
+last_reviewed: 2027-01-01
 ---
 ## How Teeth Whitening Actually Works
 

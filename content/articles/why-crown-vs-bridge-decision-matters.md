@@ -30,6 +30,7 @@ slug: why-crown-vs-bridge-decision-matters
 subcategory: Prosthodontic Overview
 subcategory_slug: overview-prostho
 title: Why the Crown vs Bridge Decision Matters
+last_reviewed: 2027-01-01
 ---
 ## Why the Crown vs Bridge Decision Matters in Replacing Missing Teeth
 

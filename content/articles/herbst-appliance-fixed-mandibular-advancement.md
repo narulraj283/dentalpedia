@@ -31,6 +31,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/15520827
   - title: "Stability of Class II correction: Long-term follow-up study (10+ years)"
     url: https://www.ncbi.nlm.nih.gov/pubmed/11583481
+last_reviewed: 2027-01-01
 ---
 If your orthodontist mentioned a Herbst appliance, you might wonder what it is and how it works. It's a special fixed appliance (meaning you can't remove it) designed to help correct a common bite problem where your lower jaw is positioned too far back. Unlike removable braces that rely on you remembering to wear them, a Herbst appliance works 24/7 to gradually reposition your jaw while still allowing you to eat and speak normally.
 

@@ -27,6 +27,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/22315129
   - title: "Gingival esthetics and smile perception: Role of gum display and shape"
     url: https://pubmed.ncbi.nlm.nih.gov/25313123
+last_reviewed: 2027-01-01
 ---
 ## Why Before-and-After Smile Transformation Matters Beyond Appearance
 

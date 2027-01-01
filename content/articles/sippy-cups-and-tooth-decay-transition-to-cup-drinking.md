@@ -40,6 +40,7 @@ slug: sippy-cups-and-tooth-decay-transition-to-cup-drinking
 subcategory: Pediatric Overview
 subcategory_slug: overview-peds
 title: Sippy Cups and Tooth Decay Transition to Cup Drinking
+last_reviewed: 2027-01-01
 ---
 ## Sippy Cups and Baby Bottle Tooth Decay
 

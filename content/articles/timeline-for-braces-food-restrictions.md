@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/1460050
   - title: "Tufekci E, Yetkiner E, Eroğlu A, Kasimoglu Y. Evaluation of traumatic injuries during orthodontic treatment with self-ligating and conventional brackets. Angle Orthod. 2011;81(1):126-132."
     url: https://pubmed.ncbi.nlm.nih.gov/20936915
+last_reviewed: 2027-01-01
 ---
 ## Protecting Your Braces Through Smart Food Choices
 

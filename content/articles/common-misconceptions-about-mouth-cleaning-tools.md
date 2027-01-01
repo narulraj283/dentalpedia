@@ -19,6 +19,7 @@ references:
   - "Clokie CM, et al. Floss and the periosteum. Australian Dental Journal. 1993;38(4):264-268."
   - "Nilsson M, et al. Comparison of interdental plaque removal between the Oral-B water flosser and traditional string floss. Journal of Clinical Dentistry. 2013;24(Spec Iss A):A5-A10."
   - "Greenstein G, et al. Efficacy of subgingival chlorhexidine irrigation on probing depth and attachment level. Journal of Periodontology. 1992;63(9):722-726."
+last_reviewed: 2027-01-01
 ---
 Walk down the oral care aisle at any drugstore and you'll see dozens of cleaning tools: electric toothbrushes, water flossers, interdental brushes, tongue scrapers. Learning more about [Oral Health Habits Complete Guide](/article/oral-health-habits-complete-guide.html) can help you understand this better. Which ones actually work? Which are worth the money?
 

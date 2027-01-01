@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/11298341
   - title: "Levin EI. Dental esthetics and the golden proportion. J Prosthet Dent. 1978;40(3):244-252."
     url: https://pubmed.ncbi.nlm.nih.gov/279537
+last_reviewed: 2027-01-01
 ---
 ## What Makes a Beautiful Smile?
 

@@ -19,6 +19,7 @@ references:
   - "Lambrechts P, Braem M, Vanderveken B, Vanherle G. Quantitative in vivo wear of human enamel. Journal of Dental Research. 1989;68(12):1752-1754."
   - "Sakaguchi RL, Ferracane JL. Review of the literature on clinical fadeout and retention of resin and resin-modified glass-ionomer restorations. European Journal of Oral Sciences. 1998;106(1):72-84."
   - "Dietschi D. Layered direct composite resin restoration for anterior teeth: clinically effective technique for exacting esthetic demands. Practical Procedures and Aesthetic Dentistry. 2001;13(5):385-395."
+last_reviewed: 2027-01-01
 ---
 ## What Is Biomimetic Cosmetic Dentistry?
 

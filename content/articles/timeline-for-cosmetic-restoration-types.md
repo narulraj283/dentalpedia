@@ -38,6 +38,7 @@ slug: timeline-for-cosmetic-restoration-types
 subcategory: Cosmetic Overview
 subcategory_slug: overview-cosmetic
 title: Cosmetic Restoration Options Compared
+last_reviewed: 2027-01-01
 ---
 ## Your Cosmetic Options Explained
 

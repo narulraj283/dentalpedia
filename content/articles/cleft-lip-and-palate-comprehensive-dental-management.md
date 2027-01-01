@@ -21,6 +21,7 @@ references:
   - "Pena-Pastrana A, Santos-Millán A. Oral rehabilitation after cleft surgery: psychological and functional considerations. Cleft Palate Craniofac J. 2008;45(6):637-642."
   - "Harding SA, Abbott BN, Tucci F, et al. Congenital oronasal fistulae; a systematic review of management and outcome. Cleft Palate Craniofac J. 2015;52(5):627-636."
   - "Semb G, Rumsey N, Sandy J. Living with cleft lip and palate: psychosocial research needs. Cleft Palate Craniofac J. 2012;49(3):277-285."
+last_reviewed: 2027-01-01
 ---
 ## The Dental Challenges of Cleft Palate
 

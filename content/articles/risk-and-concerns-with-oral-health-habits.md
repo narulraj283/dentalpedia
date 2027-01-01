@@ -44,6 +44,7 @@ slug: risk-and-concerns-with-oral-health-habits
 subcategory: Preventive Overview
 subcategory_slug: overview-prevent
 title: Risk and Concerns with Oral Health Habits
+last_reviewed: 2027-01-01
 ---
 ## Building Better Oral Health Habits
 

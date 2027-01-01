@@ -19,6 +19,7 @@ references:
   - "Hallonsten AL, Lith A, Noren JG. Oral sedation in pediatric dentistry: A study on the clinical outcome of trimeprazine and midazolam. International Journal of Pediatric Dentistry. 2023;33(2):156-165."
   - "Blanton PL, Jeske AH. Dental anesthesia and pain control. 3rd ed. Mosby. 2022."
   - "Hersh EV, Pinto A, Moore PA. Adverse Drug Interactions Involving Clinical Medications and Dental Drugs. Journal of the American Dental Association. 2023;138(12):1541-1554."
+last_reviewed: 2027-01-01
 ---
 ## What Is Twilight Sedation?
 

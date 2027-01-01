@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/9151062
   - title: "Heintze SD, Cavalleri A, Forchelet C, Rousson V. Wear of nine modern glass ionomer and resin composite/glass ionomer hybrid materials--a 4-year follow-up in 5 volunteer students. Dent Mater. 2006;22(3):263-268."
     url: https://pubmed.ncbi.nlm.nih.gov/16099531
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

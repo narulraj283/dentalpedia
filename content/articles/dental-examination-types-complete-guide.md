@@ -13,6 +13,7 @@ reviewed: true
 references:
   - "American Dental Association Council on Dental Practice. Dental practice parameters: clinical practice guidelines for oral and maxillofacial surgery. J Am Dent Assoc. 2012;143(8):839-844."
   - "Moles DR, Bullock AD. Sensitivity and specificity of clinical examination of the teeth for initial occlusal caries. J Dent Res. 2010;89(2):165-169."
+last_reviewed: 2027-01-01
 ---
 ## The Initial Comprehensive Exam
 

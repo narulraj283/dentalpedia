@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/23405705
   - title: "Flemming TF, Petersilka GJ, Mehl A, et al. Working parameters of a new sonic scaler. J Clin Periodontol. 1998;25(3):158-163."
     url: https://pubmed.ncbi.nlm.nih.gov/9550572
+last_reviewed: 2027-01-01
 ---
 ## Understanding Stubborn Tartar Buildup
 

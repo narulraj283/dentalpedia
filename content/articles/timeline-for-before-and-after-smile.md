@@ -41,6 +41,7 @@ slug: timeline-for-before-and-after-smile
 subcategory: Cosmetic Overview
 subcategory_slug: overview-cosmetic
 title: 'Comprehensive Smile Makeover Timeline: Whitening'
+last_reviewed: 2027-01-01
 ---
 ## Creating Your Dream Smile
 

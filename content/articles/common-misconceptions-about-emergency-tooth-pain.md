@@ -24,6 +24,7 @@ slug: common-misconceptions-about-emergency-tooth-pain
 subcategory: General Overview
 subcategory_slug: overview-general
 title: Common Misconceptions About Emergency Tooth
+last_reviewed: 2027-01-01
 ---
 Tooth pain can be terrifying. Your immediate instinct might be "I need a root canal!" But here's the thing: tooth pain doesn't automatically mean your tooth is dying. Many toothaches actually respond to simple treatments. Let's talk about what's really going on with that sore tooth.
 

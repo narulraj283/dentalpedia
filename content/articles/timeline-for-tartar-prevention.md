@@ -42,6 +42,7 @@ slug: timeline-for-tartar-prevention
 subcategory: Preventive Overview
 subcategory_slug: overview-prevent
 title: Calculus Prevention Through Plaque Management
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

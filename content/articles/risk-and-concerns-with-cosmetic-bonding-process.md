@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/18851441
   - title: "Brouwer F, et al. Cosmetic improvements of anterior teeth: a systematic review and meta-analysis. Dent Mater. 2013;29(10):993-1003."
     url: https://pubmed.ncbi.nlm.nih.gov/23932500
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

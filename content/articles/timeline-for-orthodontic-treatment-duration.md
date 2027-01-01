@@ -6,6 +6,7 @@ excerpt: You've probably heard that braces take about two years, but that "about
 slug: timeline-for-orthodontic-treatment-duration
 title: Timeline for Orthodontic Treatment Duration
 date: 2026-03-05
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

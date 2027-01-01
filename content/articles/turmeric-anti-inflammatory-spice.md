@@ -31,6 +31,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/24915816
   - title: "Safety profile and adverse effects of curcumin in oral health products"
     url: https://pubmed.ncbi.nlm.nih.gov/23867156
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

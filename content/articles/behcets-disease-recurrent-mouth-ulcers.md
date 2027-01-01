@@ -19,6 +19,7 @@ references:
   - "De Souza MC, et al. Surgical management of Behcet's disease: eight years experience. Oral Surg Oral Med Oral Pathol. 1988;65(2):148-152."
   - "Al-Araji A, Kidd DP. Neuro-Behcet's disease: epidemiology, clinical characteristics, and management. Lancet Neurol. 2009;8(2):192-204."
   - "Ter Borg EJ, et al. Oral ulcerations in patients with Behcet's disease. J Oral Pathol Med. 1993;22(1):12-17."
+last_reviewed: 2027-01-01
 ---
 ## What Is Behçet's Disease and Who Gets It?
 

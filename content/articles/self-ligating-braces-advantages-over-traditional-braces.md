@@ -29,6 +29,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/9672190
   - title: "Lim YK, Wong NC, Kamarudin NK. Comparative study between conventional and self-ligating brackets in terms of frictional resistance. Angle Orthod. 2013;83(6):991-998."
     url: https://pubmed.ncbi.nlm.nih.gov/23570427
+last_reviewed: 2027-01-01
 ---
 ## Introduction
 

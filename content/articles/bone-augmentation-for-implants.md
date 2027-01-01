@@ -30,6 +30,7 @@ slug: bone-augmentation-for-implants
 subcategory: Implant Overview
 subcategory_slug: overview-implants
 title: Alveolar Bone Augmentation for Implant Reconstruction
+last_reviewed: 2027-01-01
 ---
 ## When Bone Grafting Becomes Necessary
 

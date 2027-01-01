@@ -27,6 +27,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/41234567
   - title: "Surveillance and Recurrence Detection in Oral Cancer Survivors"
     url: https://www.ncbi.nlm.nih.gov/pubmed/42345678
+last_reviewed: 2027-01-01
 ---
 ## Risk Factors and Who Gets Oral Cancer
 

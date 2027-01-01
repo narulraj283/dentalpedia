@@ -48,6 +48,7 @@ slug: recovery-after-extraction-complete-guide
 subcategory: Surgical Overview
 subcategory_slug: overview-surgery
 title: Recovery After Extraction Complete Guide
+last_reviewed: 2027-01-01
 ---
 ## What Happens When Your Tooth Is Extracted
 

@@ -19,6 +19,7 @@ references:
   - "Ruf S, Pancherz H. Herbst treatment of Class II malocclusion in the early mixed dentition. Semin Orthod. 2006;12(1):56-67."
   - "Keim RG, Gottlieb EL, Nelson AH, Vogels DS. 2016 JCO study of orthodontic diagnosis and treatment procedures. J Clin Orthod. 2016;50(1):1-47."
   - "Otuyemi OD, Sote EO, Isiekwe MC. Occlusal characteristics of children with untreated primary and early mixed dentition. Angle Orthod. 1997;67(3):189-198."
+last_reviewed: 2027-01-01
 ---
 ## Your Bite, Explained Simply
 

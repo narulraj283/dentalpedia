@@ -21,6 +21,7 @@ references:
   - "Felton DA. Denture adaptation and patient satisfaction: a review of contributing factors. J Prosthodont. 2020;29(7):568-580."
   - "Peyron MA, et al. Chewing muscular sequences and food texture changes during adaptation period in denture patients. Arch Oral Biol. 2021;125:105071."
   - "Heydecke G, et al. Food selection patterns and nutritional status in denture wearers: effects of clinical adjustment. J Dent. 2021;104:103513."
+last_reviewed: 2027-01-01
 ---
 Learning to eat with new dentures takes practice. You'll need to adjust your chewing technique, learn which foods work best, and give your mouth time to adapt. Most people find eating gets progressively easier over the first few months.
 

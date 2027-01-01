@@ -43,7 +43,7 @@ slug: sports-mouthguards-for-young-athletes
 subcategory: General Dentistry
 subcategory_slug: overview-sports
 title: 'Mouthguards for Young Athletes: Selection, Fitting'
-last_reviewed: 2026-12-02
+last_reviewed: 2027-01-01
 ---
 ## Why Mouthguards Matter for Young Athletes
 

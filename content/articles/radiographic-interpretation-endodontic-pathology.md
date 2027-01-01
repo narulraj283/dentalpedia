@@ -29,6 +29,7 @@ references:
     url: https://pubmed.ncbi.nlm.nih.gov/8233419
   - title: "Torabinejad M, Shabahang S. Treatment of teeth with open apices using mineral trioxide aggregate. Pract Proced Aesthet Dent. 2007;19(10):600-606."
     url: https://pubmed.ncbi.nlm.nih.gov/18333418
+last_reviewed: 2027-01-01
 ---
 ## What Root Canal X-Rays Tell Your Dentist
 

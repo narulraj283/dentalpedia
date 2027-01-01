@@ -21,6 +21,7 @@ references:
   - "Pyndiah P, Rao A, Ravi N, et al. Extrinsic and intrinsic stains of teeth: a review. Int J Contemp Dent Med Rev. 2015;2015:020315."
   - "Joiner A. Tooth colour: a review of the literature. J Dent. 2004;32(Suppl 1):3-12."
   - "Sailer I, Adell R. Clinical and patient-reported outcomes. Int J Implant Dent. 2015;1(1):6."
+last_reviewed: 2027-01-01
 ---
 Your teeth don't stay one color forever. Understanding why they change color helps you know when a color change is normal biology versus a sign of a problem that needs treatment.
 

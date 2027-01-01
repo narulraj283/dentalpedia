@@ -19,6 +19,7 @@ references:
   - "Moles DR, Nohl F, Stirrups DR. A clinical guide to direct composite restorations in the anterior region. Dent Update. 2002;29(8):414-420."
   - "Peixoto H, Caldas LD, Cymrot M, et al. Is buccal mucosa hyperplasia a side effect of a phenytoin/nifedipine association? Head Face Med. 2016;12:1-7."
   - "Yoon A, Laskin DM. Anterior open bite treated with elimination of the posterior bite. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2000;89(1):6-8."
+last_reviewed: 2027-01-01
 ---
 ## Is Your Gummy Smile Affecting Your Confidence?
 

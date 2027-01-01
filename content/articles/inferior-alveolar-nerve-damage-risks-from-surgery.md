@@ -31,6 +31,7 @@ references:
     url: https://www.ncbi.nlm.nih.gov/pubmed/30255851
   - title: "Surgical technique modifications to minimize nerve injury risk"
     url: https://www.ncbi.nlm.nih.gov/pubmed/29360262
+last_reviewed: 2027-01-01
 ---
 If you're having jaw surgery, you may have heard about nerve injury risk. The main nerve supplying sensation to your lower jaw is the inferior alveolar nerve (IAN). While serious nerve injuries are uncommon, understanding the risks helps you make informed decisions and recognize problems if they occur. This guide explains what you need to know about nerve injury, how surgeons minimize risk, and what happens if injury does occur. Learning more about [Risk and Concerns with Pain Management Surgery](/article/risk-and-concerns-with-pain-management-surgery.html) can help you understand this better.
 
